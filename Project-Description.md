@@ -1,2 +1,0 @@
-# Project Description:
-### The Aim is to develop a web-based learning platform that engage learning to enhance their knowledge by following a learning path through answering questions which can be defined by instructors  
