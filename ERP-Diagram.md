@@ -1,1 +1,1 @@
-## This section includes ERP diagram of learning platform
+## This section includes ERP diagram of the learning platform
