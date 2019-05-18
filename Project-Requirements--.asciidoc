@@ -1,3 +1,4 @@
+
 * User can register with his/her information as an instructor or a student
 * each instructor can be a student to be enrolled in other learning paths
 * an instructor can define a topic
