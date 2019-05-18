@@ -1,15 +1,21 @@
-## This section includes brief information regrading usage of wiki data
+This section includes brief information regrading usage of wiki data:
 
 Wikidata offers a wide range of general data about our universe as well as links to other databases. The data is published under the CC0 "Public domain dedication" license. It can be edited by anyone and is maintained by Wikidata's editor community.
 
-Changes to APIs and data formats used to access Wikidata are subject to the Stable Interface Policy. Changes to stable interfaces will be announced accordingly. Note that not all data sources mentioned on this page are considered stable interfaces.
+Changes to APIs and data formats used to access Wikidata are subject to the Stable Interface Policy.
+Changes to stable interfaces will be announced accordingly. Note that not all data sources mentioned on this page are considered stable interfaces.
 
-**Using Javascript The following code is implemented in Learning Journey platform**
-### example of WebAPI link: 
+Using Javascript The following code is implemented in Learning Journey platform
+example of WebAPI link: 
+
+
 https://www.wikidata.org/w/api.php?action=wbsearchentities&search=martten&language=en&format=json
-Javascript Code for wikidata search query: 
-`<script>`
 
+
+Javascript Code for wikidata search query: 
+
+
+`<script>`
 `$("#search_wiki").keyup(function() {`
 
 `if (!this.value) {`
