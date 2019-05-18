@@ -1,7 +1,7 @@
 
 
 
-This Requirement Document Represents functional requirements of the Learning platform, basically the system requirements elicited throughout the whole semester as discussions were taking place during class.   
+*This Requirement Document Represents functional requirements of the Learning platform, basically the system requirements elicited throughout the whole semester as discussions were taking place during class.   
 
 1. User requirements:
   1.1 the user should be able to signup and create an account.
@@ -18,26 +18,29 @@ This Requirement Document Represents functional requirements of the Learning pla
   1.12 the user should be able to create materials for each lessons he/she created
   1.13 the user should be able to submit information for each material such as (material title, content)
   1.14 the user should be able to edit each material he/she created so far
-  1.15
+  1.15 the user should be able to delete each material he/she created so far
+  1.16 the user should be able to create questions for each material he/she created so far
+  1.17 the user should be able to choose the correct questions or select the correct answer while creating a question
+  1.18 the user should be able to view all questions he created so far with detailed information
+  1.19 the user should be able to track all learners that enrolled with his/her courses so far
+  1.20 the user should be able to view learner info related to courses progress (completed lessons etc)
+2. System Requirements:
+ 2.1 the System users can both create/be enrolled in any learning path
+ 2.2 each learning path has courses(lessons) lessons hierarchy implementation can be determined by the user(learning path owner)
+ 2.3 each course may not have questions but each question should have an answer (true or false) 
+ 2.4 viewing learning paths courses can be determined by users
+ 2.5 all learning paths titles should be distinguished
 
-* User can register with his/her information as an instructor or a student
-* each instructor can be a student to be enrolled in other learning paths
-* an instructor can define a topic
-* each topic has a title, content, keywords, set of questions
-* an instructor can use wiki-data query-based API to search for Topic content and select one of the results to be posted in the topic's content
-* an instructor can define keywords for each topic
-* an instructor can define a glossary for his/her topics 
-* an instructor can define a learning path 
-* an instructor can create set of multiple-choice questions for each learning path
-* an instructor should specify correct answers for each learning path
-* an instructor is able to create as many materials as he/she wants for each path he/she defines 
-* While creating a martial for a certain path, an instructor can support his/her material using wikiData (images/description)
-* learning paths are visible to each user that is registered in the platform 
-* each instructor can see the progress of his/her students while learning 
-* each glossary is a set of topics
-* students can navigate through materials for a particular learning path before starting the quiz
-* students can enroll in any course and start answering questions for a particular topic
-* each student can not move up to the next level of a particular topic unless he/she answers all questions correctly
-* students can browser all topics available in the platform  
+3. system non-functional Requirements:
+  3.1 maintainability
+  3.2 usability
+  3.3 availability 
+  3.4 security
+  3.5 portability 
+  3.6 efficiency   
 
-***
+* The Platform should provide a space for its users that have experiences in some area and want to share it with others 
+
+
+
+
