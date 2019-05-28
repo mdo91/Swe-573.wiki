@@ -25,9 +25,9 @@ software development life cycle includes:
 # Week 8:
 * integrating wikidata with learning platform project; topic title, topic description, wiki search.
 # Week 9:
- developing creating learning path by the user
+ * developing creating learning path by the user
 # Week 1o:
-developing course enrollment by the user in other courses
+* developing course enrollment by the user in other courses
 # Week 11:
-deployment in the internet 
+* deployment in the internet 
 
